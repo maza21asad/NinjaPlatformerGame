@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: b859ea3b8a2b26c4fa6d8c7d4f19b4eb
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Envir4_5
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1196.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d6223336082f8940aed145e7daf73d1
+      internalID: -398203252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_6
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1196.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55a59503ee2778046b672a1a395e29dc
+      internalID: -1870492590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_7
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1196.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92b3804afcd1d42469cf6c59236935a8
+      internalID: 481118726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_8
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1196.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41d97a4d80c790940ba1320d05eac997
+      internalID: -339050900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_9
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1196.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f134a6491049aa419599c55042b0a83
+      internalID: -1397373086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_10
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1202
+        width: 200
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48d0e8b55a35899419855848fb66c490
+      internalID: 97888995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_11
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1201
+        width: 200
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c774c02702506d647a79e6849eddecd8
+      internalID: 1231968374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_12
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1201
+        width: 200
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cf4248d06088c54697f74d9264f64b0
+      internalID: -432117918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_13
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1201
+        width: 200
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a3c9221dc907044286bb207de7c9c27
+      internalID: 621090786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_14
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 997.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b0f5842af9969449a8c3eb9081d90b9
+      internalID: 968892106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_15
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 997.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 802c2ff6fe3b26348803b4075c721ec7
+      internalID: -1767139598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_16
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 997.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477ab012c42401a4d88569f044a25c57
+      internalID: 392058245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_17
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 997.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6265971ad11588043a6266ba459f76d2
+      internalID: 1069890480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_18
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 997.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82f783dda6ecb65448c12649ce258125
+      internalID: -948784246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_19
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 997.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdf3b1816e246964e880fd23c85db7f0
+      internalID: 1468164131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_20
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 997.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c32f6061dce2b7e488d548e642cb41d4
+      internalID: 1189623461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_21
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 997.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f801e1ff007443e4a8d3aef6e9e8c3e4
+      internalID: -944196073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_22
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 997.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eda2bb5fe8d772b4aaebb0056e6ed436
+      internalID: -1203713412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_23
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 798
+        width: 196
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9377547d0436eeb4d8cafe28cc84c90b
+      internalID: -1686391248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_24
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 795
+        width: 200
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f0501b3a2200f4428368165282852fa
+      internalID: -486890612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_25
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 801
+        width: 200
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b0becee1d8cd8048a1887eaa82e6b58
+      internalID: -1325654129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_26
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 802
+        width: 201
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a5545651d8aa6544aa80c59a172c81c
+      internalID: -1905112609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_27
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 825
+        width: 199
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 593eed268a1506f45b9c192cb273f2a9
+      internalID: 1718944571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_28
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 802
+        width: 199
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9897947a8d9a8e4db0be3dc566bd1ff
+      internalID: -1449768220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_29
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 798.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 240ae073c5da1de4aa076ddaab397775
+      internalID: 1967725102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_30
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 798.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe33e28f244d3c40a92c702920fde0f
+      internalID: -1681981713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Envir4_31
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 798.625
+        width: 200.45454
+        height: 199.375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6d36b94a4bdcd7418244c98f3ac96a5
+      internalID: -845782966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Envir4_0: -828790744
+      Envir4_1: -949335878
+      Envir4_10: 97888995
+      Envir4_11: 1231968374
+      Envir4_12: -432117918
+      Envir4_13: 621090786
+      Envir4_14: 968892106
+      Envir4_15: -1767139598
+      Envir4_16: 392058245
+      Envir4_17: 1069890480
+      Envir4_18: -948784246
+      Envir4_19: 1468164131
+      Envir4_2: -1284404159
+      Envir4_20: 1189623461
+      Envir4_21: -944196073
+      Envir4_22: -1203713412
+      Envir4_23: -1686391248
+      Envir4_24: -486890612
+      Envir4_25: -1325654129
+      Envir4_26: -1905112609
+      Envir4_27: 1718944571
+      Envir4_28: -1449768220
+      Envir4_29: 1967725102
+      Envir4_3: -1010945832
+      Envir4_30: -1681981713
+      Envir4_31: -845782966
+      Envir4_32: -1706815403
+      Envir4_33: -699508382
+      Envir4_34: 1277091304
+      Envir4_35: -2088955823
+      Envir4_36: 1185864894
+      Envir4_37: -1864496138
+      Envir4_38: 809662281
+      Envir4_39: -1929924833
+      Envir4_4: -153966006
+      Envir4_40: -514345973
+      Envir4_41: -1985404108
+      Envir4_42: -232713208
+      Envir4_43: -184247099
+      Envir4_44: 1051497931
+      Envir4_45: -1345926199
+      Envir4_46: -312160426
+      Envir4_47: 404306354
+      Envir4_48: -689377652
+      Envir4_49: -1548827760
+      Envir4_5: -398203252
+      Envir4_50: -1912484828
+      Envir4_51: 951525347
+      Envir4_52: -696369352
+      Envir4_53: -1017847050
+      Envir4_54: 657686414
+      Envir4_55: -354631675
+      Envir4_56: 348194781
+      Envir4_57: -931920083
+      Envir4_58: -1597106993
+      Envir4_59: 1646267356
+      Envir4_6: -1870492590
+      Envir4_60: 1401606710
+      Envir4_61: 1195058348
+      Envir4_62: -2112215100
+      Envir4_63: -2094464220
+      Envir4_64: 1404654793
+      Envir4_65: -1418942644
+      Envir4_66: -1115290659
+      Envir4_67: 1450220948
+      Envir4_68: 1179357171
+      Envir4_69: -1138345554
+      Envir4_7: 481118726
+      Envir4_70: 418128365
+      Envir4_71: 1049578041
+      Envir4_72: 244691940
+      Envir4_8: -339050900
+      Envir4_9: -1397373086
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
